@@ -1,0 +1,38 @@
+# Frontend Docker ignore
+node_modules
+npm-debug.log
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Documentation
+*.md
+docs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Build directory (sẽ được tạo trong Docker)
+build/
+
+# Test files
+test/
+tests/
+*test*.js
+
+# Temporary files
+tmp/
+temp/

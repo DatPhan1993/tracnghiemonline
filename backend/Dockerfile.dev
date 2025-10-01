@@ -1,0 +1,23 @@
+# Backend Dockerfile cho Development
+FROM node:18-alpine
+
+# Tạo thư mục làm việc
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+
+# Cài đặt tất cả dependencies (bao gồm dev)
+RUN npm install
+
+# Copy source code
+COPY . .
+
+# Tạo thư mục uploads
+RUN mkdir -p uploads/images
+
+# Expose port
+EXPOSE 3001
+
+# Start với nodemon cho hot reload
+CMD ["npm", "run", "dev"]

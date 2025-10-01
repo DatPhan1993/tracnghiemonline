@@ -1,0 +1,84 @@
+version: '3.8'
+
+# Docker Compose cho Development
+# Sử dụng: docker-compose -f docker-compose.dev.yml up
+
+services:
+  # MySQL Database
+  mysql:
+    image: mysql:8.0
+    container_name: thi_trac_nghiem_mysql_dev
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword123
+      MYSQL_DATABASE: thi_trac_nghiem
+      MYSQL_USER: thi_user
+      MYSQL_PASSWORD: thi_password123
+    ports:
+      - "3307:3306"  # Port khác để tránh conflict
+    volumes:
+      - mysql_data_dev:/var/lib/mysql
+      - ./database/complete_schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    networks:
+      - thi_network_dev
+    command: --default-authentication-plugin=mysql_native_password
+
+  # Backend API (Development với hot reload)
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    container_name: thi_trac_nghiem_backend_dev
+    restart: always
+    environment:
+      NODE_ENV: development
+      PORT: 3001
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_USER: thi_user
+      DB_PASSWORD: thi_password123
+      DB_NAME: thi_trac_nghiem
+      JWT_SECRET: dev_jwt_secret_key
+      GROQ_API_KEY: gsk_1234567890abcdef
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./backend:/app
+      - backend_uploads_dev:/app/uploads
+      - /app/node_modules
+    depends_on:
+      - mysql
+    networks:
+      - thi_network_dev
+    command: npm run dev
+
+  # Frontend React App (Development)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    container_name: thi_trac_nghiem_frontend_dev
+    restart: always
+    environment:
+      REACT_APP_API_URL: http://localhost:3001/api
+      CHOKIDAR_USEPOLLING: true  # Cho hot reload trên Docker
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - thi_network_dev
+    command: npm start
+
+volumes:
+  mysql_data_dev:
+    driver: local
+  backend_uploads_dev:
+    driver: local
+
+networks:
+  thi_network_dev:
+    driver: bridge

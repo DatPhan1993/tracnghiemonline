@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+.DS_Store
+uploads/*.docx
+uploads/*.xlsx
+uploads/images/*.jpg
+uploads/images/*.jpeg
+uploads/images/*.png
+uploads/images/*.gif
+uploads/images/*.svg
+

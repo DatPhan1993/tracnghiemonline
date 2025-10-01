@@ -1,0 +1,190 @@
+=====================================
+  FILE MẪU CÂU HỎI TRẮC NGHIỆM
+=====================================
+
+Hướng dẫn sử dụng:
+- Copy nội dung này vào file Word (.docx) hoặc Excel (.xlsx)
+- Hỗ trợ 3 format:
+  + Cách 1: Mỗi phần trên một dòng (như mẫu dưới đây)
+  + Cách 2: Tất cả trên một dòng (như "Câu 1: Nội dung? A. Đáp án A B. Đáp án B...")
+  + Cách 3: Bảng đáp án ở cuối (cho file có công thức MathType)
+- Môn học và lớp sẽ được chọn khi upload trên website
+
+=====================================
+  MẪU CÂU HỎI TOÁN HỌC
+=====================================
+
+1. Phương trình bậc nhất một ẩn có dạng tổng quát là gì?
+A. ax + b = 0 (a ≠ 0)
+B. ax² + bx + c = 0
+C. ax + by = c
+D. x + y = 1
+→ Đáp án: A
+
+2. Căn bậc hai của 144 là bao nhiêu?
+A. 10
+B. 11
+C. 12
+D. 13
+→ Đáp án: C
+
+3. Tam giác vuông có các cạnh góc vuông là 3cm và 4cm. Cạnh huyền dài bao nhiêu?
+A. 5cm
+B. 6cm
+C. 7cm
+D. 8cm
+→ Đáp án: A
+
+4. Công thức tính diện tích hình tròn là gì?
+A. S = πr
+B. S = πr²
+C. S = 2πr
+D. S = πd
+→ Đáp án: B
+
+5. Giá trị của sin(30°) bằng bao nhiêu?
+A. 1/2
+B. √2/2
+C. √3/2
+D. 1
+→ Đáp án: A
+
+=====================================
+  MẪU CÂU HỎI VẬT LÝ
+=====================================
+
+6. Đơn vị đo cường độ dòng điện là gì?
+A. Volt (V)
+B. Ampere (A)
+C. Ohm (Ω)
+D. Watt (W)
+→ Đáp án: B
+
+7. Định luật Ohm được phát biểu như thế nào?
+A. U = I/R
+B. U = IR
+C. U = R/I
+D. I = UR
+→ Đáp án: B
+
+8. Vận tốc ánh sáng trong chân không xấp xỉ bằng bao nhiêu?
+A. 3 × 10⁶ m/s
+B. 3 × 10⁷ m/s
+C. 3 × 10⁸ m/s
+D. 3 × 10⁹ m/s
+→ Đáp án: C
+
+9. Công thức tính công suất điện là gì?
+A. P = UI
+B. P = U/I
+C. P = I/U
+D. P = U + I
+→ Đáp án: A
+
+10. Lực hấp dẫn giữa hai vật tỉ lệ thuận với gì?
+A. Tích khối lượng hai vật
+B. Tổng khối lượng hai vật
+C. Khoảng cách giữa hai vật
+D. Bình phương khoảng cách
+→ Đáp án: A
+
+=====================================
+  MẪU CÂU HỎI HÓA HỌC
+=====================================
+
+11. Công thức hóa học của nước là gì?
+A. H₂O
+B. H₂O₂
+C. HO
+D. H₃O
+→ Đáp án: A
+
+12. Nguyên tố nào có số hiệu nguyên tử là 6?
+A. Oxy
+B. Cacbon
+C. Nitơ
+D. Hydro
+→ Đáp án: B
+
+13. Phản ứng hóa học nào sau đây là phản ứng tỏa nhiệt?
+A. Sự bay hơi của nước
+B. Sự cháy của than
+C. Sự nóng chảy của băng
+D. Sự phân hủy CaCO₃
+→ Đáp án: B
+
+14. Dung dịch có pH = 7 là dung dịch gì?
+A. Axit
+B. Bazơ
+C. Trung tính
+D. Muối
+→ Đáp án: C
+
+15. Kim loại nào sau đây nhẹ nhất?
+A. Nhôm (Al)
+B. Magie (Mg)
+C. Liti (Li)
+D. Natri (Na)
+→ Đáp án: C
+
+=====================================
+  LƯU Ý QUAN TRỌNG
+=====================================
+
+✓ Mỗi câu hỏi PHẢI có đủ 4 đáp án A, B, C, D
+✓ Dòng đáp án đúng PHẢI có dạng: → Đáp án: X (hoặc Đáp án: X)
+✓ Đáp án đúng phải là A, B, C hoặc D (viết hoa)
+✓ Có thể bỏ dấu mũi tên (→) nhưng phải giữ từ "Đáp án:"
+✓ Mỗi câu hỏi cách nhau bởi một dòng trống (không bắt buộc)
+✓ Số thứ tự câu hỏi: "1.", "Câu 1:", hoặc "Câu 1 (TH)." (có ký hiệu độ khó)
+
+=====================================
+FORMAT ĐẶC BIỆT - BẢNG ĐÁP ÁN CUỐI FILE
+=====================================
+
+Dành cho file có công thức MathType (đáp án không parse được):
+
+Câu 1 (TH). Nội dung câu hỏi với công thức...
+A.  [công thức MathType - trống]
+B.  [công thức MathType - trống]
+C.  [công thức MathType - trống]
+D.  [công thức MathType - trống]
+
+Câu 2 (NB). Câu hỏi tiếp theo...
+A.  [công thức MathType - trống]
+B.  [công thức MathType - trống]
+C.  [công thức MathType - trống]
+D.  [công thức MathType - trống]
+
+... (các câu khác)
+
+Đáp án
+1-A
+2-B
+3-A
+4-D
+5-A
+
+Hệ thống sẽ:
+- Nhận diện format "Câu X (YZ)." với ký hiệu độ khó
+- Bỏ qua đáp án trống (do MathType)
+- Tìm bảng đáp án ở cuối
+- Ghép đáp án từ bảng vào câu hỏi
+- Tự động đánh dấu hasFormula = true
+- Hiển thị "[Đáp án chứa công thức - xem file gốc]"
+
+=====================================
+  CÁCH UPLOAD
+=====================================
+
+1. Copy nội dung này vào Word/Excel
+2. Chỉnh sửa câu hỏi theo nhu cầu
+3. Lưu file (.docx hoặc .xlsx)
+4. Vào trang "Quản lý câu hỏi"
+5. Nhấn nút "📤 Upload File"
+6. Chọn môn học
+7. Chọn file và nhấn "Upload"
+8. Xem kết quả: số câu thành công và danh sách lỗi (nếu có)
+
+=====================================
+
